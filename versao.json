@@ -1,9 +1,9 @@
 {
- "montagem": 14,
+ "montagem": 15,
  "data": "23/12/2026",
- "tamanho": 24611716,
- "sha256": "66b96ee253457d5a78fd945d354a1e50f4d60c479f29e88f91901fda2966e990",
+ "tamanho": 24609605,
+ "sha256": "a367f74cb7a6f5547d6795f6c5cef4e08b6587c79ed2246882e59b5123bb5c0e",
  "novidades": [
-  "Botão para remover o certificado, em Configurações"
+  "O teste grátis passou de 7 para 10 dias"
  ]
 }
