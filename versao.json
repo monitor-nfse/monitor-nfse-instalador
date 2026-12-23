@@ -1,10 +1,10 @@
 {
- "montagem": 12,
+ "montagem": 13,
  "data": "23/12/2026",
- "tamanho": 24609314,
- "sha256": "f848508510db913ea832c67ce9a6b46012fb1e42ab4d13cdad491033369790ab",
+ "tamanho": 24610158,
+ "sha256": "0d9e92feec7ab3b96c25d4333f1d81d2cf23c59dd0bc733d928965051ca3fc02",
  "novidades": [
-  "Notas por ano inteiro, além do mês",
-  "Os campos do período mudam na hora ao trocar a opção"
+  "Notas de um mês até outro, como de janeiro a junho",
+  "Atalhos de trimestre, semestre e ano inteiro"
  ]
 }
