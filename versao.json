@@ -1,10 +1,11 @@
 {
- "montagem": 9,
+ "montagem": 11,
  "data": "23/12/2026",
- "tamanho": 24604164,
- "sha256": "fe9f8c0a093b555b2029e6dc423b37fb118418cf1832b3221101e58bd5ca2eb7",
+ "tamanho": 24608909,
+ "sha256": "3bd1668248741c49ce3181f439c03caaed1d6fe455b0edf78284723bbdf4b7db",
  "novidades": [
-  "Botão Procurar atualização mais fácil de achar, no alto de Configurações.",
-  "O menu mostra a data da última atualização."
+  "Botão Arquivar em cada cliente da lista",
+  "O nome da empresa aparece ao digitar o CNPJ",
+  "Certificado do cliente direto no cadastro (opcional)"
  ]
 }
