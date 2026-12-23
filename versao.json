@@ -1,9 +1,10 @@
 {
- "montagem": 8,
+ "montagem": 9,
  "data": "23/12/2026",
- "tamanho": 24606370,
- "sha256": "43ee7e143045af5589726a63220f0bbaa5fcc9d3383bc359752ea8afbd67d2f0",
+ "tamanho": 24604164,
+ "sha256": "fe9f8c0a093b555b2029e6dc423b37fb118418cf1832b3221101e58bd5ca2eb7",
  "novidades": [
-  "Teste do botão Atualizar. Nada muda no uso do programa."
+  "Botão Procurar atualização mais fácil de achar, no alto de Configurações.",
+  "O menu mostra a data da última atualização."
  ]
 }
