@@ -1,11 +1,10 @@
 {
- "montagem": 11,
+ "montagem": 12,
  "data": "23/12/2026",
- "tamanho": 24608909,
- "sha256": "3bd1668248741c49ce3181f439c03caaed1d6fe455b0edf78284723bbdf4b7db",
+ "tamanho": 24609314,
+ "sha256": "f848508510db913ea832c67ce9a6b46012fb1e42ab4d13cdad491033369790ab",
  "novidades": [
-  "Botão Arquivar em cada cliente da lista",
-  "O nome da empresa aparece ao digitar o CNPJ",
-  "Certificado do cliente direto no cadastro (opcional)"
+  "Notas por ano inteiro, além do mês",
+  "Os campos do período mudam na hora ao trocar a opção"
  ]
 }
