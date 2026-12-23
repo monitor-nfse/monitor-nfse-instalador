@@ -1,10 +1,9 @@
 {
- "montagem": 13,
+ "montagem": 14,
  "data": "23/12/2026",
- "tamanho": 24610158,
- "sha256": "0d9e92feec7ab3b96c25d4333f1d81d2cf23c59dd0bc733d928965051ca3fc02",
+ "tamanho": 24611716,
+ "sha256": "66b96ee253457d5a78fd945d354a1e50f4d60c479f29e88f91901fda2966e990",
  "novidades": [
-  "Notas de um mês até outro, como de janeiro a junho",
-  "Atalhos de trimestre, semestre e ano inteiro"
+  "Botão para remover o certificado, em Configurações"
  ]
 }
