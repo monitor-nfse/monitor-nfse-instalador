@@ -1,10 +1,11 @@
 {
- "montagem": 17,
- "data": "23/12/2026",
- "tamanho": 24618873,
- "sha256": "07006b203d261d0b403d81d5490492cb097ba6c1ba2db75c2310a85188080048",
+ "montagem": 19,
+ "data": "24/12/2026",
+ "tamanho": 24654883,
+ "sha256": "b73ce6d6cd832e385ebbc31cb1496b11634319b708b275b3e08efc161814533f",
  "novidades": [
-  "Tema claro e tema escuro: escolha nos botões do menu, à esquerda",
-  "Quem comprou libera o programa com o código recebido por e-mail"
+  "Aceite dos termos de uso e da política de privacidade na primeira abertura",
+  "Endereço definitivo do serviço de liberação",
+  "Licenças das bibliotecas na pasta do programa"
  ]
 }
