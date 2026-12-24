@@ -1,9 +1,10 @@
 {
- "montagem": 15,
+ "montagem": 17,
  "data": "23/12/2026",
- "tamanho": 24609605,
- "sha256": "a367f74cb7a6f5547d6795f6c5cef4e08b6587c79ed2246882e59b5123bb5c0e",
+ "tamanho": 24618873,
+ "sha256": "07006b203d261d0b403d81d5490492cb097ba6c1ba2db75c2310a85188080048",
  "novidades": [
-  "O teste grátis passou de 7 para 10 dias"
+  "Tema claro e tema escuro: escolha nos botões do menu, à esquerda",
+  "Quem comprou libera o programa com o código recebido por e-mail"
  ]
 }
